@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">状态栏温度</string>
+    <string name="app_subtitle">ColorOS 14–17 · LSPosed</string>
+    <string name="module_description">在状态栏显示 CPU 与电池温度：单行/双行、温度顺序、单位、名称标签、字号、字重、对齐方式和占位宽度均可调节。</string>
+
+    <string name="activation_title">使用前请先激活模块</string>
+    <string name="activation_body">1. 在 LSPosed 管理器中启用「状态栏温度」。\n2. 作用域只需勾选「系统界面」(com.android.systemui)。\n3. 首次启用请重启系统界面，或直接重启手机。\n\n激活后，本页的修改会即时生效，无需再次重启。</string>
+    <string name="service_status_connecting">LSPosed 服务：正在连接…</string>
+
+    <string name="section_preview">实时预览</string>
+    <string name="preview_hint">虚线框代表占位区，其宽度可在下方调整；实际状态栏不会绘制边框。</string>
+    <string name="preview_dark">深色壁纸</string>
+    <string name="preview_light">浅色壁纸</string>
+    <string name="preview_disabled">温度显示已关闭</string>
+
+    <string name="section_content">显示内容</string>
+    <string name="setting_enabled">启用状态栏温度</string>
+    <string name="label_layout">显示方式</string>
+    <string name="btn_single">单行</string>
+    <string name="btn_double">双行</string>
+    <string name="label_order">温度顺序</string>
+    <string name="label_order_prefix">温度顺序（前 / 后）</string>
+    <string name="label_order_vertical">温度顺序（上 / 下）</string>
+    <string name="order_cpu_prefix">CPU 在前</string>
+    <string name="order_battery_prefix">电池在前</string>
+    <string name="order_cpu_top">CPU 在上</string>
+    <string name="order_cpu_bottom">CPU 在下</string>
+    <string name="setting_show_unit">显示温度单位</string>
+    <string name="label_unit">温度单位</string>
+    <string name="unit_celsius">℃</string>
+    <string name="unit_fahrenheit">℉</string>
+    <string name="unit_kelvin">K</string>
+    <string name="unit_hint">℃ 摄氏度 · ℉ 华氏度 · K 开尔文。关闭「显示温度单位」只隐藏符号，数值仍按所选单位换算。</string>
+    <string name="setting_show_labels">显示名称标签</string>
+    <string name="label_position">显示位置</string>
+    <string name="position_left">左侧 · 时钟后</string>
+    <string name="position_right">右侧 · 图标旁</string>
+    <string name="position_hint">右侧显示在系统图标之前；左侧显示在时钟与通知图标之间。ColorOS 17 左侧分支较复杂，如遇重叠请改用右侧。</string>
+
+    <string name="section_style">外观与占位</string>
+    <string name="label_alignment">对齐方式</string>
+    <string name="align_left">左对齐</string>
+    <string name="align_right">右对齐</string>
+    <string name="label_width">占位宽度</string>
+    <string name="label_size">字体大小</string>
+    <string name="label_weight">字体粗细</string>
+    <string name="label_line_spacing">双行行间距</string>
+    <string name="line_spacing_hint">仅双行模式生效；0 为默认间距，负值收紧、正值加大（以 0.5 dp 为步进），两行会以中心为基准对称调整。</string>
+    <string name="font_title">字体</string>
+    <string name="font_hint">出于版权原因未内置 Consolas。可导入你自行授权的 consola.ttf / .otf；未导入时优先使用系统 Consolas，否则使用内置的 Consolas 风格等宽字体 Inconsolata（SIL OFL 1.1）。</string>
+    <string name="btn_import_font">导入 Consolas 字体</string>
+    <string name="btn_reset_font">恢复内置字体</string>
+    <string name="font_importing">正在导入字体…</string>
+
+    <string name="btn_reset_all">恢复默认设置</string>
+    <string name="reset_dialog_title">恢复默认设置？</string>
+    <string name="reset_dialog_message">所有显示选项将恢复为默认值，已导入的字体也会被移除。是否继续？</string>
+    <string name="reset_dialog_confirm">恢复默认</string>
+    <string name="reset_dialog_cancel">取消</string>
+
+    <string name="section_guide">激活与使用</string>
+    <string name="guide_body">• 温度位置：右侧（默认）位于系统图标之前；左侧位于时钟与通知图标之间。ColorOS 17 左侧时钟与通知采用叠放分支，遇到重叠时可优先使用右侧。\n• 单行顺序按「前 / 后」调整，双行顺序按「上 / 下」调整。\n• CPU 温度优先读取 HardwarePropertiesManager，不可用时回退到 /sys/class/thermal 热区；电池温度来自系统电池广播。\n• 部分 ColorOS 版本受 SELinux、流体云或锁屏布局影响，可能出现「--」或仅在解锁后的状态栏显示；此时可查看日志定位。\n• 诊断日志：adb logcat -s TempStatusBar\n• LSPosed 服务仅用于同步配置，未连接时仍会通过配置提供器读取设置。</string>
+
+    <string name="font_summary_format">当前字体：%1$s</string>
+    <string name="width_value_format">%1$d dp</string>
+    <string name="size_value_format">%1$.1f dp</string>
+    <string name="spacing_value_format">%1$.1f dp</string>
+    <string name="weight_value_format">%1$s (%2$d)</string>
+    <string name="toast_font_pick_unavailable">没有可用的文件选择器</string>
+    <string name="toast_font_import_started">正在导入字体…</string>
+    <string name="toast_font_reset">已恢复内置字体</string>
+    <string name="toast_reset_done">已恢复默认设置</string>
+    <string name="toast_font_import_failed">导入失败：%1$s</string>
+    <string name="toast_font_import_ok">已导入字体：%1$s</string>
+    <string name="footer_format">v%1$s · 适用于 OnePlus ColorOS 14–17</string>
+</resources>

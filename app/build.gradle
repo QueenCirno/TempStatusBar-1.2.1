@@ -1,0 +1,61 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'dev.tempstatusbar.oneplus'
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 0
+        }
+    }
+    buildToolsVersion '37.0.0'
+
+    defaultConfig {
+        applicationId 'dev.tempstatusbar.oneplus'
+        minSdk 29
+        targetSdk 34
+        versionCode 4
+        versionName '1.2.1'
+    }
+
+    androidResources {
+        noCompress += ['ttf', 'otf']
+    }
+
+    buildTypes {
+        release {
+            // Xposed entry points, the settings provider and all target bindings use reflection.
+            minifyEnabled false
+            shrinkResources false
+            // Personal-use, self-signed build: installable without depending on a private keystore.
+            signingConfig signingConfigs.debug
+        }
+        debug {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    packaging {
+        resources {
+            excludes += ['META-INF/LICENSE*', 'META-INF/NOTICE*', 'META-INF/AL2.0', 'META-INF/LGPL2.1']
+        }
+    }
+}
+
+dependencies {
+    // Framework API 101 is the minimum; we compile against 102 and only use 101-level hooks.
+    compileOnly 'io.github.libxposed:api:102.0.0'
+    // LSPosed manager service: lets the settings app publish preferences for early boot reads.
+    implementation 'io.github.libxposed:service:102.0.0'
+
+    implementation 'androidx.appcompat:appcompat:1.7.1'
+    implementation 'com.google.android.material:material:1.12.0'
+
+    testImplementation 'junit:junit:4.13.2'
+}

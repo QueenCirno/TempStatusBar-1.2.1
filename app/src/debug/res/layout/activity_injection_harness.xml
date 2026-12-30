@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:id="@+id/harness_status_bar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="#FF15171C">
+
+        <LinearLayout
+            android:id="@+id/status_bar_start_side_except_heads_up"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="12dp">
+
+            <TextView
+                android:id="@+id/clock"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:fontFamily="sans-serif"
+                android:gravity="center_vertical"
+                android:includeFontPadding="false"
+                android:text="9:41"
+                android:textColor="#FFFFFFFF"
+                android:textSize="14sp" />
+
+            <FrameLayout
+                android:id="@+id/notification_icon_area"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:gravity="center_vertical"
+                    android:paddingStart="10dp"
+                    android:text="●"
+                    android:textColor="#FF8AB4F8"
+                    android:textSize="10sp" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/status_bar_end_side_content"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_gravity="end|center_vertical"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingEnd="12dp">
+
+            <LinearLayout
+                android:id="@+id/system_icons"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/harness_signal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:includeFontPadding="false"
+                    android:text="5G  ▂▄▆"
+                    android:textColor="#FFE3E2E6"
+                    android:textSize="11sp" />
+
+                <TextView
+                    android:id="@+id/harness_battery"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:includeFontPadding="false"
+                    android:text="87%"
+                    android:textColor="#FFE3E2E6"
+                    android:textSize="11sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:lineSpacingMultiplier="1.15"
+        android:text="这是仅 Debug 包存在的注入测试台：\n顶部是模拟 AOSP / ColorOS 结构的原生状态栏布局，温度块由真正的 StatusBarInjector 代码通过视图 ID 查找后插入。\n\n在主界面修改任意选项，再回到这里，注入结果会随 ContentProvider 更新。下方按钮验证跟随时钟文字颜色的能力。"
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="13sp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnToggleHarnessColors"
+        style="@style/Widget.Temp.ActionButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:text="切换模拟壁纸深浅" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="16dp"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnHarnessTogglePlacement"
+            style="@style/Widget.Temp.ActionButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="切换位置（即时）" />
+
+        <Space
+            android:layout_width="8dp"
+            android:layout_height="1dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnHarnessToggleAlignment"
+            style="@style/Widget.Temp.ActionButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="切换对齐（即时）" />
+    </LinearLayout>
+</LinearLayout>

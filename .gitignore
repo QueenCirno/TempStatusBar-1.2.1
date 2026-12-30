@@ -1,0 +1,15 @@
+# Gradle / Android Studio
+.gradle/
+.idea/
+*.iml
+local.properties
+app/build/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local artifacts
+*.log
+*.apk
+!dist/*.apk

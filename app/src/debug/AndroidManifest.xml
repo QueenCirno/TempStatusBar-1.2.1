@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Debug-only harness: exercises the real injection logic against a mock AOSP-style bar. -->
+        <activity
+            android:name=".hook.InjectionHarnessActivity"
+            android:exported="true"
+            android:label="Injection Harness"
+            android:theme="@style/Theme.TempStatusBar" />
+    </application>
+</manifest>

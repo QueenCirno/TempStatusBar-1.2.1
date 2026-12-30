@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#AEC6FF</color>
+    <color name="onPrimary">#002E69</color>
+    <color name="primaryContainer">#0842A0</color>
+    <color name="onPrimaryContainer">#D3E3FD</color>
+    <color name="secondary">#C5C6DD</color>
+    <color name="onSecondary">#2E3042</color>
+    <color name="secondaryContainer">#444659</color>
+    <color name="onSecondaryContainer">#E1E2F5</color>
+    <color name="tertiary">#E4BAD9</color>
+    <color name="onTertiary">#43263F</color>
+    <color name="surface">#131318</color>
+    <color name="onSurface">#E4E1E6</color>
+    <color name="surfaceDim">#131318</color>
+    <color name="surfaceBright">#39383F</color>
+    <color name="surfaceContainerLowest">#0D0E12</color>
+    <color name="surfaceContainerLow">#1A1A20</color>
+    <color name="surfaceContainer">#1E1E24</color>
+    <color name="surfaceContainerHigh">#28282F</color>
+    <color name="surfaceContainerHighest">#33333A</color>
+    <color name="surfaceVariant">#46464F</color>
+    <color name="onSurfaceVariant">#C7C5D0</color>
+    <color name="outline">#91909A</color>
+    <color name="outlineVariant">#46464F</color>
+    <color name="background">#131318</color>
+    <color name="onBackground">#E4E1E6</color>
+    <color name="launcherBackground">#0842A0</color>
+</resources>
